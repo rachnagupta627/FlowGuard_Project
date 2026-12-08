@@ -14,6 +14,7 @@ venv/
 .agents/
 .claude/
 
-# Large dataset files (keep folder structure, ignore bulky CSVs)
-data/raw_data/*.csv
-data/processed/*.csv
+# Oversized CSV files (>100 MB GitHub file limit)
+data/raw_data/CICIDS_2017_raw.csv
+data/processed/CICIDS_2017_cleaned.csv
+data/processed/CICIDS_2017_features.csv
