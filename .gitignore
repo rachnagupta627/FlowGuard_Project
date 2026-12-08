@@ -1,0 +1,19 @@
+# macOS system files
+.DS_Store
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local IDE / agent symlinks
+.agents/
+.claude/
+
+# Large dataset files (keep folder structure, ignore bulky CSVs)
+data/raw_data/*.csv
+data/processed/*.csv

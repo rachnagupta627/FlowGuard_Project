@@ -1,0 +1,2001 @@
+Actual_Label,DBSCAN_Cluster,Actual_Attack,Predicted_Anomaly
+BENIGN,0,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,2,False,False
+DoS Hulk,0,True,False
+Botnet - Attempted,3,True,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+DoS Slowhttptest,-1,True,True
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+Portscan,4,True,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,5,False,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,7,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,-1,False,True
+BENIGN,5,False,False
+BENIGN,1,False,False
+DoS Slowhttptest - Attempted,-1,True,True
+Portscan,4,True,False
+BENIGN,8,False,False
+DoS Slowhttptest - Attempted,3,True,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,6,False,False
+Portscan,4,True,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,8,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,5,False,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+BENIGN,-1,False,True
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,11,False,False
+BENIGN,-1,False,True
+Botnet - Attempted,4,True,False
+DoS Hulk,0,True,False
+BENIGN,0,False,False
+Portscan,4,True,False
+BENIGN,7,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,8,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+DoS Slowhttptest - Attempted,3,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,12,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,7,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+Portscan,4,True,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,12,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,-1,False,True
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,12,False,False
+BENIGN,-1,False,True
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,5,False,False
+BENIGN,6,False,False
+Portscan,4,True,False
+BENIGN,5,False,False
+DDoS,0,True,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,11,False,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,6,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+DDoS,0,True,False
+BENIGN,-1,False,True
+BENIGN,12,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,0,False,False
+Portscan,4,True,False
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,5,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,9,True,False
+DoS Hulk,0,True,False
+BENIGN,0,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,3,False,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+FTP-Patator,-1,True,True
+BENIGN,5,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,12,False,False
+DDoS,10,True,False
+BENIGN,5,False,False
+BENIGN,-1,False,True
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,2,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,5,False,False
+BENIGN,11,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,7,False,False
+BENIGN,1,False,False
+BENIGN,8,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,13,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+DDoS,10,True,False
+DoS Hulk,0,True,False
+BENIGN,-1,False,True
+BENIGN,11,False,False
+DoS Hulk,0,True,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+DoS Hulk,0,True,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,0,False,False
+BENIGN,11,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+DDoS,10,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,12,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,13,False,False
+BENIGN,6,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,8,False,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+DoS Hulk,0,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,11,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,7,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,8,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+BENIGN,13,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+DoS Hulk,0,True,False
+Infiltration - Portscan,9,True,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,2,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,2,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,5,False,False
+Botnet - Attempted,4,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+DDoS,0,True,False
+Portscan,4,True,False
+BENIGN,12,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,7,False,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+DoS Hulk,0,True,False
+DoS Hulk,0,True,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+DDoS,10,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,8,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,14,False,False
+BENIGN,0,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,6,False,False
+BENIGN,11,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,2,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+DDoS,0,True,False
+BENIGN,5,False,False
+Botnet - Attempted,4,True,False
+BENIGN,1,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,13,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,0,False,False
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,11,False,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,12,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,7,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,-1,False,True
+DoS Slowhttptest,-1,True,True
+BENIGN,1,False,False
+BENIGN,0,False,False
+Portscan,4,True,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+Portscan,4,True,False
+BENIGN,-1,False,True
+BENIGN,6,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+Infiltration - Portscan,9,True,False
+DDoS,10,True,False
+DDoS,10,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+DoS GoldenEye,-1,True,True
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,8,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,6,False,False
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+DoS Hulk,0,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,5,False,False
+Portscan,4,True,False
+BENIGN,2,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+DDoS,10,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+DDoS,0,True,False
+BENIGN,6,False,False
+BENIGN,5,False,False
+DDoS,10,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+BENIGN,-1,False,True
+BENIGN,0,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+Infiltration - Portscan,9,True,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,5,False,False
+FTP-Patator,-1,True,True
+BENIGN,2,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,12,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+BENIGN,13,False,False
+BENIGN,5,False,False
+BENIGN,-1,False,True
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,8,False,False
+BENIGN,6,False,False
+BENIGN,2,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+DDoS,0,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,7,False,False
+BENIGN,8,False,False
+DoS Hulk,0,True,False
+BENIGN,-1,False,True
+BENIGN,-1,False,True
+DoS Hulk,0,True,False
+Portscan,4,True,False
+BENIGN,14,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,8,False,False
+BENIGN,1,False,False
+BENIGN,12,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,6,False,False
+Botnet,0,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,-1,True,True
+BENIGN,2,False,False
+DDoS,0,True,False
+BENIGN,-1,False,True
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+BENIGN,7,False,False
+DoS Hulk,0,True,False
+DoS Hulk,0,True,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,-1,False,True
+DoS Hulk,0,True,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+BENIGN,5,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,8,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+BENIGN,14,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+SSH-Patator,-1,True,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Web Attack - Brute Force - Attempted,8,True,False
+DoS Slowhttptest - Attempted,3,True,False
+BENIGN,1,False,False
+BENIGN,7,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+DoS Hulk,0,True,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+DoS Hulk,0,True,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+DoS Slowhttptest,-1,True,True
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+Portscan,4,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+DDoS,10,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,2,False,False
+Portscan,4,True,False
+DDoS,0,True,False
+BENIGN,-1,False,True
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,8,False,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+DDoS,10,True,False
+BENIGN,2,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+Portscan,4,True,False
+BENIGN,8,False,False
+Web Attack - XSS - Attempted,8,True,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+DoS Hulk,0,True,False
+BENIGN,5,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,9,True,False
+Infiltration - Portscan,9,True,False
+BENIGN,5,False,False
+SSH-Patator,-1,True,True
+BENIGN,1,False,False
+BENIGN,-1,False,True
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,-1,False,True
+BENIGN,0,False,False
+Portscan,4,True,False
+DDoS,10,True,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,7,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,-1,False,True
+BENIGN,5,False,False
+Portscan,4,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,13,False,False
+DoS Hulk,0,True,False
+Botnet,0,True,False
+BENIGN,1,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+Botnet,0,True,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+DoS Hulk,0,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+Infiltration - Portscan,4,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,8,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,5,False,False
+BENIGN,2,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,11,False,False
+DoS Hulk,0,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,7,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,5,False,False
+BENIGN,0,False,False
+DoS Hulk,0,True,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,11,False,False
+BENIGN,-1,False,True
+BENIGN,8,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,8,False,False
+Portscan,4,True,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,0,False,False
+DoS Hulk,0,True,False
+BENIGN,0,False,False
+DoS Slowloris,-1,True,True
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,6,False,False
+BENIGN,-1,False,True
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+Portscan,4,True,False
+BENIGN,8,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,6,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+DoS Hulk,0,True,False
+BENIGN,5,False,False
+DoS Hulk,0,True,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,7,False,False
+Portscan,4,True,False
+DoS Hulk,0,True,False
+DoS Hulk,0,True,False
+BENIGN,5,False,False
+Portscan,-1,True,True
+BENIGN,2,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,-1,False,True
+DDoS,0,True,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+DoS Hulk,0,True,False
+BENIGN,-1,False,True
+BENIGN,2,False,False
+DDoS,0,True,False
+DDoS,-1,True,True
+DDoS,10,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+Botnet - Attempted,4,True,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,0,False,False
+BENIGN,7,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,8,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+DDoS,10,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,-1,False,True
+Portscan,4,True,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,0,False,False
+Infiltration - Portscan,4,True,False
+DoS Hulk,0,True,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+BENIGN,-1,False,True
+BENIGN,13,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+DoS Slowloris,-1,True,True
+BENIGN,-1,False,True
+DDoS,10,True,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+Web Attack - Brute Force - Attempted,8,True,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,12,False,False
+DoS GoldenEye,5,True,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,13,False,False
+Portscan,4,True,False
+BENIGN,-1,False,True
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+DoS Hulk,0,True,False
+BENIGN,0,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+DoS Hulk,0,True,False
+BENIGN,7,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+DoS Hulk,0,True,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+BENIGN,11,False,False
+DoS Slowloris,-1,True,True
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,11,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+Web Attack - XSS,-1,True,True
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,6,False,False
+BENIGN,-1,False,True
+BENIGN,5,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+DDoS,0,True,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+DDoS,10,True,False
+Portscan,4,True,False
+DDoS,10,True,False
+BENIGN,5,False,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,13,False,False
+BENIGN,2,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,8,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+BENIGN,-1,False,True
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Slowhttptest - Attempted,3,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+BENIGN,6,False,False
+BENIGN,0,False,False
+Portscan,4,True,False
+DDoS,0,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,7,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,0,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,12,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+DoS Hulk,0,True,False
+BENIGN,2,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+DoS Hulk,-1,True,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+FTP-Patator,-1,True,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+Portscan,4,True,False
+BENIGN,5,False,False
+BENIGN,2,False,False
+BENIGN,8,False,False
+BENIGN,2,False,False
+DoS Hulk,0,True,False
+BENIGN,8,False,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+DDoS,0,True,False
+Infiltration - Portscan,9,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,13,False,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+Portscan,4,True,False
+BENIGN,-1,False,True
+BENIGN,6,False,False
+Portscan,4,True,False
+Portscan,4,True,False
+Portscan,4,True,False
+Portscan,4,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,-1,False,True
+BENIGN,0,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+DoS Slowloris,-1,True,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+DDoS,-1,True,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,0,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,0,False,False
+BENIGN,2,False,False
+Web Attack - XSS - Attempted,8,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,13,False,False
+DoS Hulk,-1,True,True
+BENIGN,-1,False,True
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+DDoS,0,True,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+Portscan,4,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,13,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,-1,False,True
+BENIGN,-1,False,True
+BENIGN,5,False,False
+DoS Hulk,0,True,False
+BENIGN,-1,False,True
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,5,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+Infiltration - Portscan,4,True,False
+DoS Hulk,0,True,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,12,False,False
+Portscan,4,True,False
+Portscan,-1,True,True
+Portscan,4,True,False
+BENIGN,-1,False,True
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+BENIGN,5,False,False
+BENIGN,5,False,False
+Infiltration - Portscan,4,True,False
+BENIGN,-1,False,True
+BENIGN,5,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+SSH-Patator,-1,True,True
+DDoS,10,True,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+BENIGN,-1,False,True
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,2,False,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+BENIGN,5,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+BENIGN,5,False,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,0,False,False
+Portscan,4,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+BENIGN,14,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,2,False,False
+BENIGN,5,False,False
+DoS GoldenEye,-1,True,True
+DoS Hulk,0,True,False
+DoS GoldenEye,-1,True,True
+Portscan,4,True,False
+DoS Slowloris - Attempted,3,True,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,8,False,False
+BENIGN,1,False,False
+BENIGN,7,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+DDoS,0,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,5,False,False
+DoS Hulk,0,True,False
+BENIGN,-1,False,True
+BENIGN,11,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,8,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+DDoS,0,True,False
+DoS Hulk,0,True,False
+BENIGN,5,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+Portscan,4,True,False
+DoS Hulk,0,True,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,-1,False,True
+Infiltration - Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,-1,False,True
+BENIGN,5,False,False
+DoS Hulk,0,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,13,False,False
+Portscan,4,True,False
+BENIGN,5,False,False
+Infiltration - Portscan,9,True,False
+BENIGN,7,False,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+BENIGN,0,False,False
+BENIGN,6,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+BENIGN,12,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,12,False,False
+BENIGN,0,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk - Attempted,-1,True,True
+Infiltration - Portscan,4,True,False
+Infiltration - Portscan,4,True,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,8,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+DDoS,10,True,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+DDoS,10,True,False
+FTP-Patator,-1,True,True
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,11,False,False
+BENIGN,13,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,2,False,False
+Infiltration - Portscan,9,True,False
+DoS Hulk,0,True,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,6,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+Portscan,4,True,False
+Infiltration - Portscan,4,True,False
+Portscan,4,True,False
+Portscan,4,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+DDoS,0,True,False
+BENIGN,-1,False,True
+DDoS,10,True,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,2,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DDoS,10,True,False
+BENIGN,1,False,False
+BENIGN,7,False,False
+BENIGN,13,False,False
+BENIGN,13,False,False
+BENIGN,8,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Web Attack - XSS - Attempted,8,True,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+BENIGN,14,False,False
+DoS Hulk,0,True,False
+BENIGN,1,False,False
+BENIGN,-1,False,True
+BENIGN,1,False,False
+BENIGN,5,False,False
+BENIGN,1,False,False
+BENIGN,1,False,False
+Portscan,4,True,False
+Portscan,4,True,False
+BENIGN,1,False,False
+Web Attack - Brute Force - Attempted,8,True,False
+BENIGN,0,False,False
+Portscan,4,True,False
+BENIGN,-1,False,True
+BENIGN,0,False,False
+BENIGN,1,False,False
+BENIGN,0,False,False
+BENIGN,1,False,False
+DoS Hulk,0,True,False

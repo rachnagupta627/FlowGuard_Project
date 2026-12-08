@@ -1,0 +1,2 @@
+Model,Total_Flows,Potential_Anomalies,Precision,Recall,F1_Score
+Isolation Forest,50000,10000,0.2411,0.19660768164396966,0.21659255266585814

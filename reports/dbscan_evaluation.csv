@@ -1,0 +1,2 @@
+Model,Total_Flows,Potential_Anomalies,Precision,Recall,F1_Score
+DBSCAN,2000,150,0.18,0.0574468085106383,0.08709677419354839
